@@ -106,4 +106,18 @@ section{padding:48px 0}.section-head{margin-bottom:22px}h2{font-size:1.7rem;marg
 document.getElementById('year').textContent=new Date().getFullYear();
 function searchGuides(){const q=document.getElementById('searchInput').value.trim().toLowerCase();const cards=[...document.querySelectorAll('#guides .guide')];let shown=0;cards.forEach(c=>{const ok=!q||(c.innerText+' '+(c.dataset.terms||'')).toLowerCase().includes(q);c.classList.toggle('hidden',!ok);if(ok)shown++;});document.getElementById('noResults').classList.toggle('hidden',shown>0);}
 </script>
+<script>
+document.addEventListener('click', function(event) {
+  const link = event.target.closest('a[href]');
+  if (!link || !/trk\.udemy\.com/i.test(link.href)) return;
+  if (typeof gtag === 'function') {
+    gtag('event', 'udemy_affiliate_click', {
+      link_url: link.href,
+      link_text: (link.innerText || link.textContent || '').trim().slice(0, 100),
+      link_domain: 'trk.udemy.com',
+      outbound: true
+    });
+  }
+});
+</script>
 </body></html>
