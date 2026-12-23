@@ -71,4 +71,19 @@
 <p>You can study concepts and watch lessons on a phone, but many labs require a desktop operating system, virtual machine or command-line environment. Check the technical requirements before paying.</p>
 <h3>Which cybersecurity area should a beginner choose?</h3>
 <p>Start with broad security and networking fundamentals. After that, compare defensive monitoring, authorised security testing and cloud security to see which work interests you most.</p>
-<div class="links"><a href="ai-course-checklist.html">How to evaluate an AI course →</a><a href="../">Back to CoursePilot</a></div><p class="crumb">CoursePilot is independent. Some links may be affiliate links; see our <a href="../#disclosure">affiliate disclosure</a>.</p></main><footer><div class="wrap">© CoursePilot · <a href="../">Home</a></div></footer></body></html>
+<div class="links"><a href="ai-course-checklist.html">How to evaluate an AI course →</a><a href="../">Back to CoursePilot</a></div><p class="crumb">CoursePilot is independent. Some links may be affiliate links; see our <a href="../#disclosure">affiliate disclosure</a>.</p></main><footer><div class="wrap">© CoursePilot · <a href="../">Home</a></div></footer>
+<script>
+document.addEventListener('click', function(event) {
+  const link = event.target.closest('a[href]');
+  if (!link || !/trk\\.udemy\\.com/i.test(link.href)) return;
+  if (typeof gtag === 'function') {
+    gtag('event', 'udemy_affiliate_click', {
+      link_url: link.href,
+      link_text: (link.innerText || link.textContent || '').trim().slice(0, 100),
+      link_domain: 'trk.udemy.com',
+      outbound: true
+    });
+  }
+});
+</script>
+</body></html>
