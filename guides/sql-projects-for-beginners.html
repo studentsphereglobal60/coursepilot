@@ -254,7 +254,7 @@ WHERE quantity &lt;= 0;</code></pre>
 <script>
 document.addEventListener('click', function(event) {
   const link = event.target.closest('a[href]');
-  if (!link || !/trk\\.udemy\\.com/i.test(link.href)) return;
+  if (!link || !/trk\.udemy\.com/i.test(link.href)) return;
   if (typeof gtag === 'function') {
     gtag('event', 'udemy_affiliate_click', {
       link_url: link.href,
